@@ -2,5 +2,7 @@
   "name": "hstack",
   "version": "0.1.0",
   "description": "A collection of agent skills.",
-  "skills": []
+  "skills": [
+    "./skills/file-pr"
+  ]
 }
