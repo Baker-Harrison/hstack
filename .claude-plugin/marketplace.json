@@ -1,0 +1,13 @@
+{
+  "name": "hstack",
+  "owner": {
+    "name": "hstack"
+  },
+  "description": "A marketplace for the hstack plugin.",
+  "plugins": [
+    {
+      "name": "hstack",
+      "source": "./"
+    }
+  ]
+}
